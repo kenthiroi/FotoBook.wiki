@@ -1,0 +1,1 @@
+FotoBook, a Facebook clone is a social media applications that allow users to post 
