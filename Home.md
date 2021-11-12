@@ -1,5 +1,5 @@
 Welcome to the FotoBook wiki!
 
-FotoBook Design Documents
+#FotoBook Design Documents
 ***
 [MVP List]()
