@@ -2,4 +2,4 @@ Welcome to the FotoBook wiki!
 
 # FotoBook Design Documents
 ***
-[MVP List]()
+[MVP List](https://github.com/kenthiroi/FotoBook/wiki/MVP-List)
