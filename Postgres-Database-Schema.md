@@ -3,10 +3,15 @@
 |column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
-|username|string|not null, indexed, unique|
+|first_name|string|not null, indexed, unique|
+|last_name|string|not null, indexed, unique|
 |email|string|not null, indexed, unique|
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
+|birth_date|date|not null|
+|gender|string|not null|
+|hometown|string|---|
+|school|string|---|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
