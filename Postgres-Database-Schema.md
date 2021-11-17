@@ -21,6 +21,7 @@
 |---|---|---|
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed, foreign key|
+|body|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -52,5 +53,6 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed|
 |friend_id|integer|not null, indexed|
+|is_friend|boolean|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
