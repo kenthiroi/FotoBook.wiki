@@ -14,10 +14,9 @@ FotoBook is a Facebook clone. A social media application that allows users to po
 * Users will be able to add other users as friends
 * Users will be able to see each others posts and shared posts on the dashboard (Pt 6)
 
-### 5. Likes and Shares (11/26/2021, 2 days)
-* Users can like and share posts and be able to remove the like as well
+### 5. Likes (11/26/2021, 2 days)
+* Users can like posts and be able to remove the like as well
 * Each post will display how many likes are on it
-* When sharing, it will appear like a post within a post from the user who is sharing it
 
 ### 6. News Feed and Profile (11/28/2021, 2 days)
 * Users will have a personal dashboard of all the posts from people they have as friends
