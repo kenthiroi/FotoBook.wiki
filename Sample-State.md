@@ -11,7 +11,6 @@
         id: 7,
         firstName: "Kent",
         lastName: "Hiroi",
-        username: "kentodabento",
         email: "kentokento@kento.com",
         session_token: "siWTsS+gjgSgkYo",
       },
@@ -79,12 +78,14 @@
         1: {
            id: 1, 
            userId: 7,
-           friendId: 1
+           friendId: 1,
+           isFriend: true
         },
         2: {
            id: 2, 
            userId: 7,
-           friendId: 24
+           friendId: 24,
+           isFriend: true
         }
     }
   },
