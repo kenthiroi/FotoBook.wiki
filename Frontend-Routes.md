@@ -20,12 +20,6 @@
   * `ProfileComponent`
   * `PostIndex`
     * `PostIndexItem`
-* `/users/:userId/edit`
-  * `EditProfileForm`
-* `/post/new`
-  * `PostForm`
 * `/post/:postId`
   * `PostShow`
-* `/post/:postId/edit`
-  * `PostForm`
 
