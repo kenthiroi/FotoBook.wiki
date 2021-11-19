@@ -4,8 +4,11 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - Returns the users news feed and for the user search feature
+* `GET /api/users` - Returns the users news feed
 * `POST /api/users` - Sign up
+* `GET /api/users/:query` - User search route
+* `GET /api/user/:userId` - Show user
+* `PATCH /api/users/:userId` - Update user
 
 ### `session`
 * `POST /api/session` - Log in
